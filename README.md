@@ -23,6 +23,13 @@ A full-stack college project built with Python Django and MySQL. Application beh
 - Prevent deleting slots with active bookings and prevent incorrectly releasing occupied slots.
 - Browse booking history using pagination.
 
+## Clone the repository
+
+```powershell
+git clone https://github.com/Shreya051104/smart-parking-management-system.git
+cd smart-parking-management-system
+```
+
 ## Requirements
 - Python 3.10 or later
 - MySQL Server 8.x
